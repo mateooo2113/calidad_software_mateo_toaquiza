@@ -1,4 +1,4 @@
-const {generarReporteCorte} = require('../../../src/matchers/toEqual/generarReporteCorte_mp_toaquiza_mateo');
+const { generarReporteCorte } = require('../../../../src/matchers/01_igualdad/toEqual/generarReporteCorte_mp_toaquiza_mateo');
 
 describe('Generar reporte de corte', () => {
     test('calcular madera desperdiciada y restante', () => {

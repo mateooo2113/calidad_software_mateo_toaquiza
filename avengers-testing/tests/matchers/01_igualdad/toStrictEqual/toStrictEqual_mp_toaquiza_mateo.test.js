@@ -1,4 +1,4 @@
-const {registrarPedidos} = require('../../../src/matchers/toStictEqual/registrarPedidos_mp_toaquiza_mateo');
+const { registrarPedidos } = require('../../../../src/matchers/01_igualdad/toStrictEqual/registrarPedidos_mp_toaquiza_mateo');
 describe('Registrar pedidos', () => {
     test('Se registra un pedido nuevo con los datos proporcionados', () => {
         const nombre = 'Mesa de comedor';

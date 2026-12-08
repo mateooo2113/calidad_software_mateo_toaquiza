@@ -1,5 +1,5 @@
 const {calcularMueblesFabricables} = 
-    require('../../../src/matchers/toBe/calcularMueblesFabricables_mp_toaquiza_mateo');
+    require('../../../../src/matchers/01_igualdad/toBe/calcularMueblesFabricables_mp_toaquiza_mateo');
     describe('Muebles fabricables', () => {
 
 test('Calculo de los muebles que se pueden fabricar', () => {

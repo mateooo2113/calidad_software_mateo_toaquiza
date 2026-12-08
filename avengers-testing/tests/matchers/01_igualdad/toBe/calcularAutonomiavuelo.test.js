@@ -1,5 +1,4 @@
-const {calcularAutonomiaVuelo} = 
-    require('../../../src/matchers/toBe/calcularAutonomiavuelo');
+const { calcularAutonomiaVuelo } = require('../../../../src/matchers/01_igualdad/toBe/calcularAutonomiaVuelo');
     describe('Autonomia de vuelo', () => {
 
 test('Calculo de los minutos de vuelo', () => {
