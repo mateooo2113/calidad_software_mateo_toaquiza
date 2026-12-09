@@ -1,4 +1,4 @@
-const { calcularPoderMjolnir } =
+const { calcularPoderMjolnir, calcularProduccionEnergetica, procesarLecturaEnergetica } =
     require('../../../src/matchers/04_numericos/calcularPoderMjolnir');
 describe('Prueba de mayor del Poder de Mjolnir', () => {
 
@@ -18,4 +18,34 @@ describe('Prueba de mayor del Poder de Mjolnir', () => {
         expect(resultado).toBeLessThanOrEqual(1000)
 
     }); 
+});
+
+describe ('Produccion energètica',()=>{
+
+    test('Cercano',()=>{
+
+        const resultado = calcularProduccionEnergetica(
+            0.1,0.2,0.3);
+
+        expect(resultado).toBeCloseTo(0.6,5);
+
+    });
+});
+
+
+describe ('Procesar lectura Energetica',()=>{
+
+    test('Recibir numero',()=>{
+
+        const resultado = procesarLecturaEnergetica(
+            "20.5");
+            expect(resultado).toBe(20.5)
+
+    });
+
+    test ('Recibir NaN',()=>{
+        const resultado= procesarLecturaEnergetica(
+            'ERROR_SENSOR');
+            expect(resultado).toBeNaN()
+    });
 });
